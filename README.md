@@ -1,0 +1,3 @@
+Brain fried by AI coding so doing AoC by hand in rust :)
+
+Don't read the code its bad I am remembering how to code....
